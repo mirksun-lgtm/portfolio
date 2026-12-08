@@ -82,4 +82,13 @@ a:hover { color: var(--color-accent); text-decoration-color: var(--color-accent)
   .hero__actions { flex-direction: column; align-items: stretch; }
   .hero__actions .btn { width: 100%; }
   .hero__frame { min-height: 0; }
+
+  /* Мобильный: плотнее между блоками, текст и кнопки по центру */
+  :root { --section-gap: 48px; --section-gap-s: 40px; --section-gap-l: 64px; }
+  .hero { padding-block: var(--space-2xl); }
+  .section-head { margin-bottom: var(--space-lg); }
+  .hero__copy, .cases, .services, .process, .footer { text-align: center; }
+  .hero__actions, .case__actions { justify-content: center; }
+  .case .btn { align-self: center; }
+  .footer__contacts, .footer__links { align-items: center; }
 }
