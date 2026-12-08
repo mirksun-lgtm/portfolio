@@ -36,6 +36,8 @@ a:hover { color: var(--color-accent); text-decoration-color: var(--color-accent)
 .case__shot .case__frame { transition: transform var(--dur-short) var(--ease-out); }
 .case__shot:hover .case__frame { outline-color: var(--color-ink); transform: scale(1.015); }
 .case__shot:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.case__actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-lg); }
+.case .case__actions .btn { margin-top: 0; }
 .case h3 { margin-top: var(--space-lg); }
 .case p { margin-top: var(--space-xs); color: var(--color-ink-2); }
 .case .btn { align-self: flex-start; margin-top: var(--space-lg); }
