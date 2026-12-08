@@ -38,8 +38,8 @@ python -m http.server 8000
 - [x] Реальные контакты: @wilsonsun87, mirksun@gmail.com (без заглушек)
 - [x] `lang="ru"`, один `h1`, title, description, OpenGraph, alt у картинок
 - [x] Адаптив 1024 / 768 / 480 и 360 px без горизонтальной прокрутки
-- [ ] Ссылка на витрину открывается после деплоя
-- [x] Lighthouse: SEO / Accessibility / Best Practices = 100 (проверено на локальном сервере 27.11.2026)
+- [x] Ссылка на витрину открывается после деплоя (https://mirksun-lgtm.github.io/portfolio/)
+- [x] Lighthouse: SEO / Accessibility / Best Practices = 100 (локально и на живой странице, 08.12.2026)
 
 ## Лицензии
 
